@@ -1,5 +1,10 @@
 # AVITECHNO Agentic RCM Ops
 
+![AGENTIC RCM OPS — AVITECHNO engineering portfolio](https://raw.githubusercontent.com/Avinashsingh011/Avinashsingh011/929b863e5ddd331fff76c8055095905acc5c620a/project-banners/agentic-rcm.svg)
+
+[View my professional engineering portfolio](https://github.com/Avinashsingh011)  ·  [AVITECHNO](https://avitechno.in/)  ·  [LinkedIn](https://www.linkedin.com/in/avinashkumar3005/)
+
+
 A portfolio demonstration for the **AI & Automation Team Lead – Agentic AI** role. It pairs a branded browser-local showcase with a runnable FastAPI, SQLite, Docker Compose and read-only MCP prototype.
 
 > **Demo data only.** This is not a production healthcare system. Do not enter real patient information or expose this starter directly to the public internet.
